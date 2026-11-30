@@ -1,7 +1,7 @@
 {
  "source": "https://bydautomotive.com.au/find-us",
- "fetched_at_utc": "2026-11-29T20:51:12Z",
- "fetched_at_aest": "2026-11-30 07:51 AEDT",
+ "fetched_at_utc": "2026-11-30T02:39:23Z",
+ "fetched_at_aest": "2026-11-30 13:39 AEDT",
  "count": 127,
  "count_all": 133,
  "by_state": {
@@ -33,8 +33,8 @@
  "all_pin_types": {
   "repairer": 19,
   "pickup": 133,
-  "service": 111,
-  "warranty": 111
+  "service": 112,
+  "warranty": 112
  },
  "locations": [
   {
@@ -124,7 +124,7 @@
    "state": "NSW",
    "postcode": "2880",
    "phone": "08 8087 2463",
-   "website": "",
+   "website": "https://evdealergroup-byd.com.au",
    "lat": -31.959166805239,
    "lng": 141.44275472511
   },
