@@ -1,9 +1,9 @@
 {
  "source": "https://bydautomotive.com.au/find-us",
- "fetched_at_utc": "2026-12-02T18:10:20Z",
- "fetched_at_aest": "2026-12-03 05:10 AEDT",
+ "fetched_at_utc": "2026-12-03T19:56:36Z",
+ "fetched_at_aest": "2026-12-04 06:56 AEDT",
  "count": 127,
- "count_all": 133,
+ "count_all": 137,
  "by_state": {
   "NSW": 44,
   "VIC": 33,
@@ -16,9 +16,9 @@
  },
  "by_state_all": {
   "NSW": 44,
-  "VIC": 37,
-  "QLD": 24,
-  "WA": 11,
+  "VIC": 39,
+  "QLD": 25,
+  "WA": 12,
   "SA": 11,
   "TAS": 3,
   "ACT": 2,
@@ -27,12 +27,12 @@
  "by_badge": {
   "Experience Centre": 127,
   "Pop-up Experience": 3,
-  "Coming Soon": 2,
+  "Coming Soon": 6,
   "Test Drive & Delivery Centre": 1
  },
  "all_pin_types": {
   "repairer": 19,
-  "pickup": 133,
+  "pickup": 137,
   "service": 112,
   "warranty": 112
  },
@@ -818,6 +818,19 @@
    "lng": 144.35257064948
   },
   {
+   "id": "4663",
+   "name": "BYD Horsham",
+   "badge": "Coming Soon",
+   "address": "Coming Soon",
+   "city": "Horsham",
+   "state": "VIC",
+   "postcode": "3400",
+   "phone": "",
+   "website": "",
+   "lat": -36.722373733297,
+   "lng": 142.20370427034
+  },
+  {
    "id": "4460",
    "name": "BYD Kilmore",
    "badge": "Experience Centre",
@@ -829,6 +842,19 @@
    "website": "https://evdealergroup-byd.com.au",
    "lat": -37.309761859083,
    "lng": 144.9492947021
+  },
+  {
+   "id": "4664",
+   "name": "BYD Leongatha",
+   "badge": "Coming Soon",
+   "address": "Coming Soon",
+   "city": "Leongatha",
+   "state": "VIC",
+   "postcode": "3953",
+   "phone": "",
+   "website": "",
+   "lat": -38.481197985373,
+   "lng": 145.94918999365
   },
   {
    "id": "4347",
@@ -1169,6 +1195,19 @@
    "lng": 153.19647246115
   },
   {
+   "id": "4662",
+   "name": "BYD Charters Towers",
+   "badge": "Coming Soon",
+   "address": "Coming Soon",
+   "city": "Charters Towers City",
+   "state": "QLD",
+   "postcode": "4820",
+   "phone": "",
+   "website": "",
+   "lat": -20.074503159336,
+   "lng": 146.25787646605
+  },
+  {
    "id": "4349",
    "name": "BYD Dalby",
    "badge": "Experience Centre",
@@ -1492,6 +1531,19 @@
    "website": "https://evdealergroup-byd.com.au",
    "lat": -31.892368504417,
    "lng": 116.01463346519
+  },
+  {
+   "id": "4661",
+   "name": "BYD Northam",
+   "badge": "Coming Soon",
+   "address": "Coming Soon",
+   "city": "Northam",
+   "state": "WA",
+   "postcode": "6401",
+   "phone": "",
+   "website": "",
+   "lat": -31.648644818664,
+   "lng": 116.67348043302
   },
   {
    "id": "144",
