@@ -1,7 +1,7 @@
 {
  "source": "https://bydautomotive.com.au/find-us",
- "fetched_at_utc": "2026-12-08T20:49:00Z",
- "fetched_at_aest": "2026-12-09 07:49 AEDT",
+ "fetched_at_utc": "2026-12-09T05:36:31Z",
+ "fetched_at_aest": "2026-12-09 16:36 AEDT",
  "count": 127,
  "count_all": 137,
  "by_state": {
@@ -33,8 +33,8 @@
  "all_pin_types": {
   "repairer": 19,
   "pickup": 137,
-  "service": 112,
-  "warranty": 112
+  "service": 113,
+  "warranty": 113
  },
  "locations": [
   {
