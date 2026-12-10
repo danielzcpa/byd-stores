@@ -1,9 +1,9 @@
 {
  "source": "https://bydautomotive.com.au/find-us",
- "fetched_at_utc": "2026-12-09T19:26:01Z",
- "fetched_at_aest": "2026-12-10 06:26 AEDT",
+ "fetched_at_utc": "2026-12-10T08:33:37Z",
+ "fetched_at_aest": "2026-12-10 19:33 AEDT",
  "count": 127,
- "count_all": 137,
+ "count_all": 138,
  "by_state": {
   "NSW": 44,
   "VIC": 33,
@@ -15,7 +15,7 @@
   "NT": 1
  },
  "by_state_all": {
-  "NSW": 44,
+  "NSW": 45,
   "VIC": 39,
   "QLD": 25,
   "WA": 12,
@@ -26,13 +26,14 @@
  },
  "by_badge": {
   "Experience Centre": 127,
+  "Sales Centre": 1,
   "Pop-up Experience": 3,
   "Coming Soon": 6,
   "Test Drive & Delivery Centre": 1
  },
  "all_pin_types": {
   "repairer": 19,
-  "pickup": 137,
+  "pickup": 138,
   "service": 113,
   "warranty": 113
  },
@@ -322,6 +323,19 @@
    "website": "https://evdealergroup-byd.com.au",
    "lat": -33.936921457383,
    "lng": 150.91346462823
+  },
+  {
+   "id": "4686",
+   "name": "BYD Macquarie Park",
+   "badge": "Sales Centre",
+   "address": "1 Test Street",
+   "city": "Macquarie Park",
+   "state": "NSW",
+   "postcode": "8888",
+   "phone": "0298888777",
+   "website": "",
+   "lat": -25.610111,
+   "lng": 134.354806
   },
   {
    "id": "178",
