@@ -1,7 +1,7 @@
 {
  "source": "https://bydautomotive.com.au/find-us",
- "fetched_at_utc": "2026-12-13T14:59:14Z",
- "fetched_at_aest": "2026-12-14 01:59 AEDT",
+ "fetched_at_utc": "2026-12-14T05:37:13Z",
+ "fetched_at_aest": "2026-12-14 16:37 AEDT",
  "count": 127,
  "count_all": 138,
  "by_state": {
@@ -341,14 +341,14 @@
    "id": "178",
    "name": "BYD Maitland",
    "badge": "Experience Centre",
-   "address": "173/187 Newcastle Street",
-   "city": "East Maitland",
+   "address": "Cnr New England Hwy &amp; Bungaree St",
+   "city": "Maitland",
    "state": "NSW",
-   "postcode": "2323",
-   "phone": "02 4999 6783",
+   "postcode": "2320",
+   "phone": "02 4068 1399",
    "website": "https://evdealergroup-byd.com.au",
-   "lat": -32.743259429932,
-   "lng": 151.5775604248
+   "lat": -32.726202857865,
+   "lng": 151.54321944421
   },
   {
    "id": "4118",
