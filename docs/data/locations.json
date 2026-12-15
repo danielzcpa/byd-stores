@@ -1,13 +1,13 @@
 {
  "source": "https://bydautomotive.com.au/find-us",
- "fetched_at_utc": "2026-12-15T01:23:38Z",
- "fetched_at_aest": "2026-12-15 12:23 AEDT",
- "count": 127,
+ "fetched_at_utc": "2026-12-15T20:51:45Z",
+ "fetched_at_aest": "2026-12-16 07:51 AEDT",
+ "count": 128,
  "count_all": 138,
  "by_state": {
   "NSW": 44,
   "VIC": 33,
-  "QLD": 22,
+  "QLD": 23,
   "WA": 11,
   "SA": 11,
   "TAS": 3,
@@ -25,17 +25,17 @@
   "NT": 1
  },
  "by_badge": {
-  "Experience Centre": 127,
+  "Experience Centre": 128,
   "Sales Centre": 1,
   "Pop-up Experience": 3,
-  "Coming Soon": 6,
+  "Coming Soon": 5,
   "Test Drive & Delivery Centre": 1
  },
  "all_pin_types": {
   "repairer": 19,
   "pickup": 138,
-  "service": 113,
-  "warranty": 113
+  "service": 116,
+  "warranty": 116
  },
  "locations": [
   {
@@ -1209,17 +1209,17 @@
    "lng": 153.19647246115
   },
   {
-   "id": "4662",
+   "id": "4655",
    "name": "BYD Charters Towers",
-   "badge": "Coming Soon",
-   "address": "Coming Soon",
+   "badge": "Experience Centre",
+   "address": "57 Mosman St",
    "city": "Charters Towers City",
    "state": "QLD",
    "postcode": "4820",
-   "phone": "",
-   "website": "",
-   "lat": -20.074503159336,
-   "lng": 146.25787646605
+   "phone": "07 4754 5500",
+   "website": "https://evdealergroup-byd.com.au",
+   "lat": -20.07450678953,
+   "lng": 146.25787618743
   },
   {
    "id": "4349",
@@ -1294,7 +1294,7 @@
    "city": "Indooroopilly",
    "state": "QLD",
    "postcode": "4068",
-   "phone": "1300 269 378",
+   "phone": "07 3568 6250",
    "website": "https://evdealergroup-byd.com.au",
    "lat": -27.4990208,
    "lng": 152.9726339
