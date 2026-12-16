@@ -1,7 +1,7 @@
 {
  "source": "https://bydautomotive.com.au/find-us",
- "fetched_at_utc": "2026-12-15T20:51:45Z",
- "fetched_at_aest": "2026-12-16 07:51 AEDT",
+ "fetched_at_utc": "2026-12-16T09:28:47Z",
+ "fetched_at_aest": "2026-12-16 20:28 AEDT",
  "count": 128,
  "count_all": 138,
  "by_state": {
@@ -137,7 +137,7 @@
    "city": "Brookvale",
    "state": "NSW",
    "postcode": "2100",
-   "phone": "02 9308 8488",
+   "phone": "1300 410 787",
    "website": "https://evdealergroup-byd.com.au",
    "lat": -33.761689912657,
    "lng": 151.27658389448

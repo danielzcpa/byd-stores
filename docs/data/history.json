@@ -1950,7 +1950,7 @@
  },
  {
   "date": "2026-12-16",
-  "fetched_at_utc": "2026-12-15T20:51:45Z",
+  "fetched_at_utc": "2026-12-16T09:28:47Z",
   "count": 128,
   "count_all": 138,
   "by_state": {
@@ -1973,24 +1973,8 @@
    "ACT": 2,
    "NT": 1
   },
-  "added": [
-   {
-    "id": "4655",
-    "name": "BYD Charters Towers",
-    "state": "QLD",
-    "city": "Charters Towers City",
-    "badge": "Experience Centre"
-   }
-  ],
-  "removed": [
-   {
-    "id": "4662",
-    "name": "BYD Charters Towers",
-    "state": "QLD",
-    "city": "Charters Towers City",
-    "badge": "Coming Soon"
-   }
-  ],
+  "added": [],
+  "removed": [],
   "renamed": [],
   "status": []
  }
