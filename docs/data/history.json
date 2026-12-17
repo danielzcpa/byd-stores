@@ -1980,9 +1980,9 @@
  },
  {
   "date": "2026-12-17",
-  "fetched_at_utc": "2026-12-17T01:23:02Z",
+  "fetched_at_utc": "2026-12-17T07:43:29Z",
   "count": 128,
-  "count_all": 138,
+  "count_all": 147,
   "by_state": {
    "NSW": 44,
    "VIC": 33,
@@ -1994,16 +1994,80 @@
    "NT": 1
   },
   "by_state_all": {
-   "NSW": 45,
-   "VIC": 39,
-   "QLD": 25,
-   "WA": 12,
+   "NSW": 47,
+   "VIC": 40,
+   "QLD": 29,
+   "WA": 14,
    "SA": 11,
    "TAS": 3,
    "ACT": 2,
    "NT": 1
   },
-  "added": [],
+  "added": [
+   {
+    "id": "4695",
+    "name": "BYD Ballina (Pop-up)",
+    "state": "NSW",
+    "city": "Ballina",
+    "badge": "Coming Soon"
+   },
+   {
+    "id": "4698",
+    "name": "BYD Inverell",
+    "state": "NSW",
+    "city": "Inverell",
+    "badge": "Coming Soon"
+   },
+   {
+    "id": "4694",
+    "name": "BYD Bairnsdale",
+    "state": "VIC",
+    "city": "Bairnsdale",
+    "badge": "Coming Soon"
+   },
+   {
+    "id": "4693",
+    "name": "BYD Ayr",
+    "state": "QLD",
+    "city": "Ayr",
+    "badge": "Coming Soon"
+   },
+   {
+    "id": "4697",
+    "name": "BYD Innisfail",
+    "state": "QLD",
+    "city": "Innisfail",
+    "badge": "Coming Soon"
+   },
+   {
+    "id": "4700",
+    "name": "BYD Maryborough",
+    "state": "QLD",
+    "city": "Maryborough",
+    "badge": "Coming Soon"
+   },
+   {
+    "id": "4701",
+    "name": "BYD Morayfield",
+    "state": "QLD",
+    "city": "Morayfield",
+    "badge": "Coming Soon"
+   },
+   {
+    "id": "4696",
+    "name": "BYD Forrestdale",
+    "state": "WA",
+    "city": "Forrestdale",
+    "badge": "Coming Soon"
+   },
+   {
+    "id": "4699",
+    "name": "BYD Goldfields",
+    "state": "WA",
+    "city": "Goldfields",
+    "badge": "Coming Soon"
+   }
+  ],
   "removed": [],
   "renamed": [],
   "status": []
