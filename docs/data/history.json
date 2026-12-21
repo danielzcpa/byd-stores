@@ -2164,13 +2164,13 @@
  },
  {
   "date": "2026-12-21",
-  "fetched_at_utc": "2026-12-21T01:31:19Z",
-  "count": 128,
-  "count_all": 147,
+  "fetched_at_utc": "2026-12-21T07:50:07Z",
+  "count": 130,
+  "count_all": 148,
   "by_state": {
    "NSW": 44,
-   "VIC": 33,
-   "QLD": 23,
+   "VIC": 34,
+   "QLD": 24,
    "WA": 11,
    "SA": 11,
    "TAS": 3,
@@ -2180,16 +2180,32 @@
   "by_state_all": {
    "NSW": 47,
    "VIC": 40,
-   "QLD": 29,
+   "QLD": 30,
    "WA": 14,
    "SA": 11,
    "TAS": 3,
    "ACT": 2,
    "NT": 1
   },
-  "added": [],
+  "added": [
+   {
+    "id": "4691",
+    "name": "BYD Mount Isa",
+    "state": "QLD",
+    "city": "Mount Isa",
+    "badge": "Experience Centre"
+   }
+  ],
   "removed": [],
   "renamed": [],
-  "status": []
+  "status": [
+   {
+    "id": "4663",
+    "name": "BYD Horsham",
+    "state": "VIC",
+    "from": "Coming Soon",
+    "to": "Experience Centre"
+   }
+  ]
  }
 ]

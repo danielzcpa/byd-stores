@@ -1,13 +1,13 @@
 {
  "source": "https://bydautomotive.com.au/find-us",
- "fetched_at_utc": "2026-12-21T01:31:19Z",
- "fetched_at_aest": "2026-12-21 12:31 AEDT",
- "count": 128,
- "count_all": 147,
+ "fetched_at_utc": "2026-12-21T07:50:07Z",
+ "fetched_at_aest": "2026-12-21 18:50 AEDT",
+ "count": 130,
+ "count_all": 148,
  "by_state": {
   "NSW": 44,
-  "VIC": 33,
-  "QLD": 23,
+  "VIC": 34,
+  "QLD": 24,
   "WA": 11,
   "SA": 11,
   "TAS": 3,
@@ -17,7 +17,7 @@
  "by_state_all": {
   "NSW": 47,
   "VIC": 40,
-  "QLD": 29,
+  "QLD": 30,
   "WA": 14,
   "SA": 11,
   "TAS": 3,
@@ -25,15 +25,15 @@
   "NT": 1
  },
  "by_badge": {
-  "Experience Centre": 128,
-  "Coming Soon": 14,
+  "Experience Centre": 130,
+  "Coming Soon": 13,
   "Sales Centre": 1,
   "Pop-up Experience": 3,
   "Test Drive & Delivery Centre": 1
  },
  "all_pin_types": {
   "repairer": 19,
-  "pickup": 147,
+  "pickup": 148,
   "service": 116,
   "warranty": 116
  },
@@ -873,13 +873,13 @@
   {
    "id": "4663",
    "name": "BYD Horsham",
-   "badge": "Coming Soon",
-   "address": "Coming Soon",
+   "badge": "Experience Centre",
+   "address": "22 O'Callaghans Pde",
    "city": "Horsham",
    "state": "VIC",
    "postcode": "3400",
-   "phone": "",
-   "website": "",
+   "phone": "03 5382 0157",
+   "website": "https://evdealergroup-byd.com.au",
    "lat": -36.722373733297,
    "lng": 142.20370427034
   },
@@ -1454,6 +1454,19 @@
    "website": "https://evdealergroup-byd.com.au",
    "lat": -27.533432085284,
    "lng": 153.07455130141
+  },
+  {
+   "id": "4691",
+   "name": "BYD Mount Isa",
+   "badge": "Experience Centre",
+   "address": "40-42 Marian St",
+   "city": "Mount Isa",
+   "state": "QLD",
+   "postcode": "4825",
+   "phone": "07 4743 8866",
+   "website": "https://evdealergroup-byd.com.au",
+   "lat": -20.726147524279,
+   "lng": 139.50100994386
   },
   {
    "id": "4309",
