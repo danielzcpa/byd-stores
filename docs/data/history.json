@@ -2290,5 +2290,35 @@
   "removed": [],
   "renamed": [],
   "status": []
+ },
+ {
+  "date": "2026-12-24",
+  "fetched_at_utc": "2026-12-23T15:43:12Z",
+  "count": 131,
+  "count_all": 151,
+  "by_state": {
+   "NSW": 44,
+   "VIC": 34,
+   "QLD": 24,
+   "WA": 11,
+   "SA": 11,
+   "TAS": 4,
+   "ACT": 2,
+   "NT": 1
+  },
+  "by_state_all": {
+   "NSW": 47,
+   "VIC": 42,
+   "QLD": 30,
+   "WA": 14,
+   "SA": 11,
+   "TAS": 4,
+   "ACT": 2,
+   "NT": 1
+  },
+  "added": [],
+  "removed": [],
+  "renamed": [],
+  "status": []
  }
 ]
