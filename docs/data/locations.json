@@ -1,9 +1,9 @@
 {
  "source": "https://bydautomotive.com.au/find-us",
- "fetched_at_utc": "2026-12-23T01:15:37Z",
- "fetched_at_aest": "2026-12-23 12:15 AEDT",
+ "fetched_at_utc": "2026-12-23T07:47:52Z",
+ "fetched_at_aest": "2026-12-23 18:47 AEDT",
  "count": 131,
- "count_all": 149,
+ "count_all": 151,
  "by_state": {
   "NSW": 44,
   "VIC": 34,
@@ -16,7 +16,7 @@
  },
  "by_state_all": {
   "NSW": 47,
-  "VIC": 40,
+  "VIC": 42,
   "QLD": 30,
   "WA": 14,
   "SA": 11,
@@ -26,16 +26,16 @@
  },
  "by_badge": {
   "Experience Centre": 131,
-  "Coming Soon": 13,
+  "Coming Soon": 15,
   "Sales Centre": 1,
   "Pop-up Experience": 3,
   "Test Drive & Delivery Centre": 1
  },
  "all_pin_types": {
   "repairer": 19,
-  "pickup": 149,
-  "service": 116,
-  "warranty": 116
+  "pickup": 151,
+  "service": 117,
+  "warranty": 117
  },
  "locations": [
   {
@@ -1014,6 +1014,19 @@
    "lng": 144.93376569081
   },
   {
+   "id": "4704",
+   "name": "BYD Preston",
+   "badge": "Coming Soon",
+   "address": "496-506 High Street",
+   "city": "Preston",
+   "state": "VIC",
+   "postcode": "3072",
+   "phone": "03 7034 8888",
+   "website": "https://bydpreston.com.au",
+   "lat": -37.734590026654,
+   "lng": 145.00475539874
+  },
+  {
    "id": "182",
    "name": "BYD Richmond",
    "badge": "Experience Centre",
@@ -1103,6 +1116,19 @@
    "website": "https://evdealergroup-byd.com.au",
    "lat": -38.208004929452,
    "lng": 146.49646975742
+  },
+  {
+   "id": "4703",
+   "name": "BYD Wangaratta",
+   "badge": "Coming Soon",
+   "address": "70-72 Tone Road",
+   "city": "Wangaratta",
+   "state": "VIC",
+   "postcode": "3677",
+   "phone": "03 7034 8888",
+   "website": "https://bydwangaratta.com.au",
+   "lat": -36.366285851597,
+   "lng": 146.29709103354
   },
   {
    "id": "4356",
