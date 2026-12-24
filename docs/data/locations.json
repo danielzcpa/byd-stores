@@ -1,9 +1,9 @@
 {
  "source": "https://bydautomotive.com.au/find-us",
- "fetched_at_utc": "2026-12-23T21:15:32Z",
- "fetched_at_aest": "2026-12-24 08:15 AEDT",
+ "fetched_at_utc": "2026-12-24T01:49:57Z",
+ "fetched_at_aest": "2026-12-24 12:49 AEDT",
  "count": 131,
- "count_all": 151,
+ "count_all": 152,
  "by_state": {
   "NSW": 44,
   "VIC": 34,
@@ -15,7 +15,7 @@
   "NT": 1
  },
  "by_state_all": {
-  "NSW": 47,
+  "NSW": 48,
   "VIC": 42,
   "QLD": 30,
   "WA": 14,
@@ -26,16 +26,16 @@
  },
  "by_badge": {
   "Experience Centre": 131,
-  "Coming Soon": 15,
+  "Coming Soon": 16,
   "Sales Centre": 1,
   "Pop-up Experience": 3,
   "Test Drive & Delivery Centre": 1
  },
  "all_pin_types": {
   "repairer": 19,
-  "pickup": 151,
-  "service": 117,
-  "warranty": 117
+  "pickup": 152,
+  "service": 118,
+  "warranty": 118
  },
  "locations": [
   {
@@ -518,6 +518,19 @@
    "website": "https://bydrockdale.com.au",
    "lat": -33.961283476726,
    "lng": 151.1380734019
+  },
+  {
+   "id": "4708",
+   "name": "BYD Rouse Hil",
+   "badge": "Coming Soon",
+   "address": "1 Capital Pl",
+   "city": "Rouse Hill",
+   "state": "NSW",
+   "postcode": "2155",
+   "phone": "02 7226 8888",
+   "website": "https://bydrousehill.com.au",
+   "lat": -33.673252196839,
+   "lng": 150.9130463168
   },
   {
    "id": "4379",
