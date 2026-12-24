@@ -2293,9 +2293,9 @@
  },
  {
   "date": "2026-12-24",
-  "fetched_at_utc": "2026-12-24T01:49:57Z",
+  "fetched_at_utc": "2026-12-24T08:43:25Z",
   "count": 131,
-  "count_all": 152,
+  "count_all": 157,
   "by_state": {
    "NSW": 44,
    "VIC": 34,
@@ -2307,10 +2307,10 @@
    "NT": 1
   },
   "by_state_all": {
-   "NSW": 48,
-   "VIC": 42,
-   "QLD": 30,
-   "WA": 14,
+   "NSW": 49,
+   "VIC": 43,
+   "QLD": 31,
+   "WA": 16,
    "SA": 11,
    "TAS": 4,
    "ACT": 2,
@@ -2318,10 +2318,38 @@
   },
   "added": [
    {
-    "id": "4708",
-    "name": "BYD Rouse Hil",
+    "id": "4712",
+    "name": "BYD Armidale",
     "state": "NSW",
-    "city": "Rouse Hill",
+    "city": "Armidale",
+    "badge": "Coming Soon"
+   },
+   {
+    "id": "4710",
+    "name": "BYD Braeside",
+    "state": "VIC",
+    "city": "Braeside",
+    "badge": "Coming Soon"
+   },
+   {
+    "id": "4711",
+    "name": "BYD Beaudesert",
+    "state": "QLD",
+    "city": "Beaudesert",
+    "badge": "Coming Soon"
+   },
+   {
+    "id": "4713",
+    "name": "BYD Clarkson",
+    "state": "WA",
+    "city": "Clarkson",
+    "badge": "Coming Soon"
+   },
+   {
+    "id": "4714",
+    "name": "BYD Morley",
+    "state": "WA",
+    "city": "Morley",
     "badge": "Coming Soon"
    }
   ],

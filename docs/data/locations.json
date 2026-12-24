@@ -1,9 +1,9 @@
 {
  "source": "https://bydautomotive.com.au/find-us",
- "fetched_at_utc": "2026-12-24T01:49:57Z",
- "fetched_at_aest": "2026-12-24 12:49 AEDT",
+ "fetched_at_utc": "2026-12-24T08:43:25Z",
+ "fetched_at_aest": "2026-12-24 19:43 AEDT",
  "count": 131,
- "count_all": 152,
+ "count_all": 157,
  "by_state": {
   "NSW": 44,
   "VIC": 34,
@@ -15,10 +15,10 @@
   "NT": 1
  },
  "by_state_all": {
-  "NSW": 48,
-  "VIC": 42,
-  "QLD": 30,
-  "WA": 14,
+  "NSW": 49,
+  "VIC": 43,
+  "QLD": 31,
+  "WA": 16,
   "SA": 11,
   "TAS": 4,
   "ACT": 2,
@@ -26,14 +26,14 @@
  },
  "by_badge": {
   "Experience Centre": 131,
-  "Coming Soon": 16,
+  "Coming Soon": 21,
   "Sales Centre": 1,
   "Pop-up Experience": 3,
   "Test Drive & Delivery Centre": 1
  },
  "all_pin_types": {
   "repairer": 19,
-  "pickup": 152,
+  "pickup": 157,
   "service": 118,
   "warranty": 118
  },
@@ -63,6 +63,19 @@
    "website": "https://evdealergroup-byd.com.au",
    "lat": -33.919806922326,
    "lng": 151.19206203289
+  },
+  {
+   "id": "4712",
+   "name": "BYD Armidale",
+   "badge": "Coming Soon",
+   "address": "Coming Soon",
+   "city": "Armidale",
+   "state": "NSW",
+   "postcode": "2350",
+   "phone": "",
+   "website": "",
+   "lat": -30.514821517943,
+   "lng": 151.67004137161
   },
   {
    "id": "380",
@@ -334,8 +347,8 @@
    "postcode": "2360",
    "phone": "",
    "website": "",
-   "lat": 0,
-   "lng": 0
+   "lat": -29.773400867602,
+   "lng": 151.11354030187
   },
   {
    "id": "112",
@@ -726,6 +739,19 @@
    "website": "https://bydnunawading.com.au",
    "lat": -37.819102,
    "lng": 145.122098
+  },
+  {
+   "id": "4710",
+   "name": "BYD Braeside",
+   "badge": "Coming Soon",
+   "address": "Coming Soon",
+   "city": "Braeside",
+   "state": "VIC",
+   "postcode": "3195",
+   "phone": "",
+   "website": "",
+   "lat": -37.993096417303,
+   "lng": 145.10710940178
   },
   {
    "id": "122",
@@ -1235,6 +1261,19 @@
    "lng": 147.40266891903
   },
   {
+   "id": "4711",
+   "name": "BYD Beaudesert",
+   "badge": "Coming Soon",
+   "address": "Coming Soon",
+   "city": "Beaudesert",
+   "state": "QLD",
+   "postcode": "4285",
+   "phone": "",
+   "website": "",
+   "lat": -27.991767738904,
+   "lng": 152.99321940265
+  },
+  {
    "id": "142",
    "name": "BYD Brisbane",
    "badge": "Experience Centre",
@@ -1400,8 +1439,8 @@
    "postcode": "4860",
    "phone": "",
    "website": "",
-   "lat": 0,
-   "lng": 0
+   "lat": -17.523896630526,
+   "lng": 146.02613715629
   },
   {
    "id": "4037",
@@ -1452,8 +1491,8 @@
    "postcode": "4650",
    "phone": "",
    "website": "",
-   "lat": 0,
-   "lng": 0
+   "lat": -25.537293384301,
+   "lng": 152.70266659873
   },
   {
    "id": "4373",
@@ -1638,6 +1677,19 @@
    "lng": 115.9255813734
   },
   {
+   "id": "4713",
+   "name": "BYD Clarkson",
+   "badge": "Coming Soon",
+   "address": "Coming Soon",
+   "city": "Clarkson",
+   "state": "WA",
+   "postcode": "6030",
+   "phone": "",
+   "website": "",
+   "lat": 0,
+   "lng": 0
+  },
+  {
    "id": "4696",
    "name": "BYD Forrestdale",
    "badge": "Coming Soon",
@@ -1714,6 +1766,19 @@
    "website": "https://evdealergroup-byd.com.au",
    "lat": -31.892368504417,
    "lng": 116.01463346519
+  },
+  {
+   "id": "4714",
+   "name": "BYD Morley",
+   "badge": "Coming Soon",
+   "address": "Coming Soon",
+   "city": "Morley",
+   "state": "WA",
+   "postcode": "6062",
+   "phone": "",
+   "website": "",
+   "lat": 0,
+   "lng": 0
   },
   {
    "id": "4661",
