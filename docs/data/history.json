@@ -2509,14 +2509,14 @@
  },
  {
   "date": "2026-12-30",
-  "fetched_at_utc": "2026-12-30T01:17:34Z",
-  "count": 131,
+  "fetched_at_utc": "2026-12-30T08:34:14Z",
+  "count": 132,
   "count_all": 157,
   "by_state": {
    "NSW": 44,
    "VIC": 34,
    "QLD": 24,
-   "WA": 11,
+   "WA": 12,
    "SA": 11,
    "TAS": 4,
    "ACT": 2,
@@ -2532,8 +2532,24 @@
    "ACT": 2,
    "NT": 1
   },
-  "added": [],
-  "removed": [],
+  "added": [
+   {
+    "id": "4654",
+    "name": "BYD Northam",
+    "state": "WA",
+    "city": "Northam",
+    "badge": "Experience Centre"
+   }
+  ],
+  "removed": [
+   {
+    "id": "4661",
+    "name": "BYD Northam",
+    "state": "WA",
+    "city": "Northam",
+    "badge": "Coming Soon"
+   }
+  ],
   "renamed": [],
   "status": []
  }

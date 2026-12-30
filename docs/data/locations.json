@@ -1,14 +1,14 @@
 {
  "source": "https://bydautomotive.com.au/find-us",
- "fetched_at_utc": "2026-12-30T01:17:34Z",
- "fetched_at_aest": "2026-12-30 12:17 AEDT",
- "count": 131,
+ "fetched_at_utc": "2026-12-30T08:34:14Z",
+ "fetched_at_aest": "2026-12-30 19:34 AEDT",
+ "count": 132,
  "count_all": 157,
  "by_state": {
   "NSW": 44,
   "VIC": 34,
   "QLD": 24,
-  "WA": 11,
+  "WA": 12,
   "SA": 11,
   "TAS": 4,
   "ACT": 2,
@@ -25,8 +25,8 @@
   "NT": 1
  },
  "by_badge": {
-  "Experience Centre": 131,
-  "Coming Soon": 21,
+  "Experience Centre": 132,
+  "Coming Soon": 20,
   "Sales Centre": 1,
   "Pop-up Experience": 3,
   "Test Drive & Delivery Centre": 1
@@ -1781,17 +1781,17 @@
    "lng": 0
   },
   {
-   "id": "4661",
+   "id": "4654",
    "name": "BYD Northam",
-   "badge": "Coming Soon",
-   "address": "Coming Soon",
+   "badge": "Experience Centre",
+   "address": "3 Peel Tce",
    "city": "Northam",
    "state": "WA",
    "postcode": "6401",
-   "phone": "",
-   "website": "",
-   "lat": -31.648644818664,
-   "lng": 116.67348043302
+   "phone": "0428 331 874",
+   "website": "https://evdealergroup-byd.com.au",
+   "lat": -31.648643056543,
+   "lng": 116.67348237547
   },
   {
    "id": "144",
