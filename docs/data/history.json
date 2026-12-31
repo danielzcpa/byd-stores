@@ -2555,14 +2555,14 @@
  },
  {
   "date": "2026-12-31",
-  "fetched_at_utc": "2026-12-31T03:01:15Z",
-  "count": 132,
+  "fetched_at_utc": "2026-12-31T10:37:12Z",
+  "count": 135,
   "count_all": 157,
   "by_state": {
    "NSW": 44,
-   "VIC": 34,
-   "QLD": 24,
-   "WA": 12,
+   "VIC": 35,
+   "QLD": 25,
+   "WA": 13,
    "SA": 11,
    "TAS": 4,
    "ACT": 2,
@@ -2581,6 +2581,28 @@
   "added": [],
   "removed": [],
   "renamed": [],
-  "status": []
+  "status": [
+   {
+    "id": "4710",
+    "name": "BYD Braeside",
+    "state": "VIC",
+    "from": "Coming Soon",
+    "to": "Experience Centre"
+   },
+   {
+    "id": "4700",
+    "name": "BYD Maryborough",
+    "state": "QLD",
+    "from": "Coming Soon",
+    "to": "Experience Centre"
+   },
+   {
+    "id": "4699",
+    "name": "BYD Goldfields",
+    "state": "WA",
+    "from": "Coming Soon",
+    "to": "Experience Centre"
+   }
+  ]
  }
 ]
